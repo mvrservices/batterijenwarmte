@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" class="js-uit">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,6 +13,7 @@
 <meta property="og:locale" content="nl_NL">
 <link rel="icon" href="logo-icoon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.className=document.documentElement.className.replace("js-uit","js");</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Wanneer is de salderingsregeling gestopt?","acceptedAnswer":{"@type":"Answer","text":"De salderingsregeling is op 1 januari 2027 gestopt. Sindsdien mag je teruggeleverde zonnestroom niet meer wegstrepen tegen je verbruik."}},{"@type":"Question","name":"Wat krijg je nog voor teruggeleverde stroom?","acceptedAnswer":{"@type":"Answer","text":"Je leverancier betaalt een terugleververgoeding. Tot 2030 moet die minstens 50% van het kale leveringstarief zijn, de stroomprijs zonder belastingen."}},{"@type":"Question","name":"Lonen zonnepanelen na 2027 nog?","acceptedAnswer":{"@type":"Answer","text":"In de meeste gevallen wel. Stroom die je zelf direct gebruikt, hoef je niet in te kopen. Alleen teruggeleverde stroom is minder waard geworden."}}]}</script>
 </head>
 <body>
@@ -169,5 +170,6 @@ m.forEach(function(d){d.addEventListener('toggle',function(){if(d.open)dicht(d);
 document.addEventListener('click',function(e){if(!e.target.closest('.nav details'))dicht(null);});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')dicht(null);});})();
 </script>
+<script src="effecten.js" defer></script>
 </body>
 </html>

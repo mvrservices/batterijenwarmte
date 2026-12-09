@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" class="js-uit">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,6 +13,7 @@
 <meta property="og:locale" content="nl_NL">
 <link rel="icon" href="logo-icoon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.className=document.documentElement.className.replace("js-uit","js");</script>
 </head>
 <body>
 <header class="site-header">
@@ -232,6 +233,7 @@ m.forEach(function(d){d.addEventListener('toggle',function(){if(d.open)dicht(d);
 document.addEventListener('click',function(e){if(!e.target.closest('.nav details'))dicht(null);});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')dicht(null);});})();
 </script>
+<script src="effecten.js" defer></script>
 <script src="rekentools.js"></script>
 </body>
 </html>

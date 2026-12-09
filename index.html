@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" class="js-uit">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,6 +13,7 @@
 <meta property="og:locale" content="nl_NL">
 <link rel="icon" href="logo-icoon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.className=document.documentElement.className.replace("js-uit","js");</script>
 <meta name="3efb307be07790a" content="4425164bbe969673188ee0405bc599f6" />
 </head>
 <body>
@@ -51,115 +52,146 @@
   </div>
 </header>
 <main>
-<div class="hero">
+<div class="hero hero-donker">
+  <div class="hero-gloed" aria-hidden="true"></div>
   <div class="wrap hero-grid">
-    <div>
-    <h1>Zonnepanelen na de saldering: wat loont nu echt?</h1>
-    <p>Vanaf 1 januari 2027 mag je teruggeleverde zonnestroom niet meer wegstrepen tegen je verbruik. Wij rekenen eerlijk met je mee: over thuisbatterijen, warmtepompen en het energiecontract dat daarbij past.</p>
-    <div class="knoppen">
-      <a class="knop knop-primair" href="rekentool-einde-salderen.html">Bereken wat het jou kost</a>
-      <a class="knop knop-secundair" href="rekentool-thuisbatterij.html">Loont een thuisbatterij?</a>
+    <div class="hero-tekst">
+      <p class="hero-label">Onafhankelijke rekentools &middot; bijgewerkt december 2026</p>
+      <h1>Zonnepanelen na de saldering: wat loont nu <span class="accent">echt</span>?</h1>
+      <p>Vanaf 1 januari 2027 mag je teruggeleverde zonnestroom niet meer wegstrepen tegen je verbruik. Ik reken eerlijk met je mee: over thuisbatterijen, warmtepompen en het energiecontract dat daarbij past.</p>
+      <div class="knoppen">
+        <a class="knop knop-zon" href="rekentool-einde-salderen.html">Bereken wat het jou kost</a>
+        <a class="knop knop-glas" href="rekentool-thuisbatterij.html">Loont een thuisbatterij?</a>
+      </div>
+      <ul class="hero-punten">
+        <li><strong>7</strong> gratis rekentools</li>
+        <li><strong>0</strong> verkooppraat</li>
+        <li><strong>100%</strong> narekenbaar</li>
+      </ul>
     </div>
+    <div class="hero-beeld kantel" data-diepte="10">
+      <img src="hero.svg" alt="3D-illustratie van een huis met zonnepanelen, een thuisbatterij en een warmtepomp" width="520" height="400">
     </div>
-    <div class="hero-beeld"><img src="hero.svg" alt="3D-illustratie van een huis met zonnepanelen, een thuisbatterij en een warmtepomp" width="520" height="400"></div>
   </div>
+  <svg class="hero-golf" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C 240 90 480 0 720 30 C 960 60 1200 10 1440 40 L1440 80 L0 80 Z" fill="currentColor"/></svg>
+</div>
+
+<div class="wrap">
+  <a class="aftel kantel" data-diepte="4" href="warmtepomp.html">
+    <span class="aftel-getal"><span id="dagen-tot">&ndash;</span><small>dagen</small></span>
+    <span class="aftel-tekst"><strong>Tot 1 januari 2027 daalt de warmtepompsubsidie.</strong> Koop je uiterlijk 31 december, dan krijg je nog &euro;&nbsp;225 per kW in plaats van &euro;&nbsp;120.</span>
+    <span class="aftel-pijl" aria-hidden="true">&rarr;</span>
+  </a>
 </div>
 
 <section>
   <div class="wrap">
-    <h2>Begin bij je eigen situatie</h2>
-    <p class="intro">Geen algemene beloftes, maar sommen met jouw cijfers. Je hebt alleen je laatste jaarafrekening nodig.</p>
-    <div class="kaarten">
-      <div class="kaart">
-        <div class="label">Rekentool</div>
-        <h3>Wat kost het einde van salderen jou?</h3>
-        <p>Vul je opwek en verbruik in en zie hoeveel je per jaar misloopt nu salderen voorbij is.</p>
-        <a class="meer" href="rekentool-einde-salderen.html">Naar de rekentool &rarr;</a>
-      </div>
-      <div class="kaart">
-        <div class="label">Rekentool</div>
-        <h3>Verdient een thuisbatterij zich terug?</h3>
-        <p>Zie in een paar seconden hoeveel een batterij per jaar bespaart en na hoeveel jaar je hem eruit hebt.</p>
-        <a class="meer" href="rekentool-thuisbatterij.html">Naar de rekentool &rarr;</a>
-      </div>
-      <div class="kaart">
-        <div class="label">Uitleg</div>
-        <h3>Salderingsregeling gestopt: wat nu?</h3>
-        <p>Wat er precies verandert, wat je nog wel krijgt voor teruglevering en welke stappen het meeste opleveren.</p>
-        <a class="meer" href="salderingsregeling-gestopt.html">Lees de uitleg &rarr;</a>
-      </div>
-      <div class="kaart">
-        <div class="label">Vergelijking</div>
-        <h3>Thuisbatterijen vergelijken</h3>
-        <p>Vijf populaire stekkerbatterijen naast elkaar, plus de route via een energiepartij of installateur.</p>
-        <a class="meer" href="thuisbatterij-vergelijken.html">Bekijk de vergelijking &rarr;</a>
-      </div>
-      <div class="kaart">
-        <div class="label">Warmtepomp</div>
-        <h3>Hybride of volledig elektrisch?</h3>
-        <p>Kosten, besparing en de subsidie voor 2027. Let op: koop je v&oacute;&oacute;r 1 januari, dan krijg je nog de hogere subsidie.</p>
-        <a class="meer" href="warmtepomp.html">Naar de warmtepompgids &rarr;</a>
-      </div>
-      <div class="kaart">
-        <div class="label">Airco</div>
-        <h3>Koelen &eacute;n verwarmen met een airco</h3>
-        <p>Mobiel of split, wat het kost en hoeveel je bespaart als je er ook mee verwarmt.</p>
-        <a class="meer" href="airco.html">Naar de aircogids &rarr;</a>
-      </div>
-      <div class="kaart">
-        <div class="label">Zonnepanelen</div>
-        <h3>Lonen zonnepanelen nog na 2027?</h3>
-        <p>Kosten, terugverdientijd en welke omvormer past. Met rekentool voor jouw dak.</p>
-        <a class="meer" href="zonnepanelen.html">Naar de zonnepanelengids &rarr;</a>
-      </div>
-      <div class="kaart">
-        <div class="label">Isolatie</div>
-        <h3>Isoleren en kleine besparingen</h3>
-        <p>Wat levert het meest op, wat kost het en wanneer vraag je subsidie aan? Plus gratis tips die direct helpen.</p>
-        <a class="meer" href="isolatie-en-besparen.html">Naar de isolatiegids &rarr;</a>
-      </div>
-      <div class="kaart">
-        <div class="label">Laadpaal</div>
-        <h3>Laadpaal thuis: loont het?</h3>
-        <p>Wat een laadpaal kost, hoeveel je bespaart tegenover openbaar laden en hoe je laadt op eigen zonnestroom.</p>
-        <a class="meer" href="laadpaal.html">Naar de laadpaalgids &rarr;</a>
-      </div>
+    <h2 class="reveal">Waar wil je meer over weten?</h2>
+    <p class="intro reveal">Kies een onderwerp. Overal vind je uitleg in gewone taal, actuele bedragen en een rekentool voor jouw situatie.</p>
+    <div class="tegels">
+      <a class="tegel kantel reveal" href="zonnepanelen.html">
+        <span class="tegel-icoon"><svg aria-hidden="true"><use href="iconen.svg#i-zon"/></svg></span>
+        <span class="tegel-titel">Zonnepanelen</span>
+        <span class="tegel-tekst">Lonen ze nog na 2027?</span>
+      </a>
+      <a class="tegel kantel reveal" href="thuisbatterij-vergelijken.html">
+        <span class="tegel-icoon"><svg aria-hidden="true"><use href="iconen.svg#i-batterij"/></svg></span>
+        <span class="tegel-titel">Thuisbatterijen</span>
+        <span class="tegel-tekst">5 modellen vergeleken</span>
+      </a>
+      <a class="tegel kantel reveal" href="warmtepomp.html">
+        <span class="tegel-icoon"><svg aria-hidden="true"><use href="iconen.svg#i-warmtepomp"/></svg></span>
+        <span class="tegel-titel">Warmtepompen</span>
+        <span class="tegel-tekst">Hybride of all-electric</span>
+      </a>
+      <a class="tegel kantel reveal" href="airco.html">
+        <span class="tegel-icoon"><svg aria-hidden="true"><use href="iconen.svg#i-airco"/></svg></span>
+        <span class="tegel-titel">Airco's</span>
+        <span class="tegel-tekst">Koelen &eacute;n verwarmen</span>
+      </a>
+      <a class="tegel kantel reveal" href="isolatie-en-besparen.html">
+        <span class="tegel-icoon"><svg aria-hidden="true"><use href="iconen.svg#i-isolatie"/></svg></span>
+        <span class="tegel-titel">Isolatie</span>
+        <span class="tegel-tekst">Wat levert het meest op?</span>
+      </a>
+      <a class="tegel kantel reveal" href="laadpaal.html">
+        <span class="tegel-icoon"><svg aria-hidden="true"><use href="iconen.svg#i-laadpaal"/></svg></span>
+        <span class="tegel-titel">Laadpalen</span>
+        <span class="tegel-tekst">Thuis laden op zonnestroom</span>
+      </a>
+      <a class="tegel kantel reveal" href="energiecontract-vergelijken.html">
+        <span class="tegel-icoon"><svg aria-hidden="true"><use href="iconen.svg#i-contract"/></svg></span>
+        <span class="tegel-titel">Energiecontract</span>
+        <span class="tegel-tekst">Let op terugleverkosten</span>
+      </a>
+      <a class="tegel kantel reveal" href="salderingsregeling-gestopt.html">
+        <span class="tegel-icoon"><svg aria-hidden="true"><use href="iconen.svg#i-kalender"/></svg></span>
+        <span class="tegel-titel">Einde saldering</span>
+        <span class="tegel-tekst">Wat verandert er?</span>
+      </a>
     </div>
   </div>
 </section>
 
-<section class="band">
+<section class="band band-zacht">
   <div class="wrap">
-    <h2>Drie manieren om meer uit je zonnepanelen te halen</h2>
-    <p class="intro">Na de saldering is de vuistregel simpel: gebruik zoveel mogelijk van je eigen stroom zelf. Dat kan op drie manieren, van gratis tot een flinke investering.</p>
+    <h2 class="reveal">Reken het zelf uit</h2>
+    <p class="intro reveal">Geen algemene beloftes, maar sommen met jouw cijfers. Je hebt alleen je laatste jaarafrekening nodig.</p>
     <div class="kaarten">
-      <div class="kaart">
-        <div class="label">Gratis</div>
-        <h3>Verbruik verschuiven</h3>
-        <p>Wasmachine, vaatwasser en de elektrische auto overdag laten draaien. Kost niets en levert direct iets op.</p>
-        <a class="meer" href="salderingsregeling-gestopt.html#verschuiven">Tips lezen &rarr;</a>
-      </div>
-      <div class="kaart">
-        <div class="label">Weinig moeite</div>
-        <h3>Een passend energiecontract</h3>
-        <p>Terugleverkosten en vergoedingen verschillen sterk per leverancier. Een ander contract kan zo een paar honderd euro per jaar schelen.</p>
-        <a class="meer" href="energiecontract-vergelijken.html">Contracten vergelijken &rarr;</a>
-      </div>
-      <div class="kaart">
-        <div class="label">Investering</div>
-        <h3>Thuisbatterij of warmtepomp</h3>
-        <p>Overdag opslaan of omzetten in warmte. Kan lonen, maar niet voor iedereen. Reken het eerst uit.</p>
-        <a class="meer" href="rekentool-thuisbatterij.html">Eerst rekenen &rarr;</a>
-      </div>
+      <a class="kaart kaart-link kantel reveal" href="rekentool-einde-salderen.html">
+        <span class="kaart-icoon"><svg aria-hidden="true"><use href="iconen.svg#i-reken"/></svg></span>
+        <h3>Wat kost het einde van salderen jou?</h3>
+        <p>Zie hoeveel je per jaar misloopt, en wat 10% meer eigen verbruik oplevert.</p>
+        <span class="meer">Naar de rekentool &rarr;</span>
+      </a>
+      <a class="kaart kaart-link kantel reveal" href="rekentool-thuisbatterij.html">
+        <span class="kaart-icoon"><svg aria-hidden="true"><use href="iconen.svg#i-batterij"/></svg></span>
+        <h3>Verdient een thuisbatterij zich terug?</h3>
+        <p>Besparing per jaar en terugverdientijd, met een eerlijk oordeel.</p>
+        <span class="meer">Naar de rekentool &rarr;</span>
+      </a>
+      <a class="kaart kaart-link kantel reveal" href="warmtepomp.html#rekentool">
+        <span class="kaart-icoon"><svg aria-hidden="true"><use href="iconen.svg#i-warmtepomp"/></svg></span>
+        <h3>Hoeveel warmtepompsubsidie krijg jij?</h3>
+        <p>Vergelijk direct het bedrag bij aankoop in 2026 en in 2027.</p>
+        <span class="meer">Naar de rekentool &rarr;</span>
+      </a>
     </div>
   </div>
 </section>
 
 <section>
+  <div class="wrap">
+    <h2 class="reveal">Drie manieren om meer uit je zonnepanelen te halen</h2>
+    <p class="intro reveal">Na de saldering is de vuistregel simpel: gebruik zoveel mogelijk van je eigen stroom zelf. Van gratis tot een flinke investering.</p>
+    <div class="stappen">
+      <a class="stap kantel reveal" href="salderingsregeling-gestopt.html#verschuiven">
+        <span class="stap-nr">1</span>
+        <span class="label">Gratis</span>
+        <h3>Verbruik verschuiven</h3>
+        <p>Wasmachine, vaatwasser en de elektrische auto overdag laten draaien. Kost niets en levert direct iets op.</p>
+      </a>
+      <a class="stap kantel reveal" href="energiecontract-vergelijken.html">
+        <span class="stap-nr">2</span>
+        <span class="label">Weinig moeite</span>
+        <h3>Een passend energiecontract</h3>
+        <p>Terugleverkosten en vergoedingen verschillen sterk per leverancier. Dat kan een paar honderd euro per jaar schelen.</p>
+      </a>
+      <a class="stap kantel reveal" href="rekentool-thuisbatterij.html">
+        <span class="stap-nr">3</span>
+        <span class="label">Investering</span>
+        <h3>Thuisbatterij of warmtepomp</h3>
+        <p>Overdag opslaan of omzetten in warmte. Kan lonen, maar niet voor iedereen. Reken het eerst uit.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="band band-donker">
   <div class="wrap smal">
-    <h2>Waarom deze site?</h2>
-    <p>Over thuisbatterijen wordt veel beloofd. De ACM waarschuwde al dat aanbieders de besparing vaak te rooskleurig voorstellen. Daarom laten wij al onze aannames zien, zodat je ze zelf kunt aanpassen. En als een batterij voor jou niet loont, zeggen we dat ook.</p>
-    <p>We verdienen geld via affiliatelinks, onder andere naar energieleveranciers. Dat heeft geen invloed op de uitkomst van onze rekentools. <a href="over.html#verdienmodel">Zo werkt ons verdienmodel</a>.</p>
+    <h2 class="reveal">Waarom deze site?</h2>
+    <p class="reveal">Ik ben Michel. Ik heb zelf zonnepanelen en een warmtepomp, en ik werk in de energiebranche. Over thuisbatterijen wordt veel beloofd: de ACM waarschuwde al dat aanbieders de besparing vaak te rooskleurig voorstellen. Daarom laat ik al mijn aannames zien, zodat je ze zelf kunt aanpassen. En als iets voor jou niet loont, zeg ik dat ook.</p>
+    <p class="reveal">Ik verdien geld via affiliatelinks, onder andere naar energieleveranciers. Dat heeft geen invloed op de uitkomst van de rekentools. <a href="over.html#verdienmodel">Zo werkt mijn verdienmodel</a>.</p>
   </div>
 </section>
 </main>
@@ -204,5 +236,6 @@ m.forEach(function(d){d.addEventListener('toggle',function(){if(d.open)dicht(d);
 document.addEventListener('click',function(e){if(!e.target.closest('.nav details'))dicht(null);});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')dicht(null);});})();
 </script>
+<script src="effecten.js" defer></script>
 </body>
 </html>
