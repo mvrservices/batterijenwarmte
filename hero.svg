@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 400" role="img" aria-label="3D-illustratie van een huis met zonnepanelen, thuisbatterij en warmtepomp">
+<defs><linearGradient id="lucht" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff4dc"/><stop offset="1" stop-color="#eaf4ee"/></linearGradient><linearGradient id="pan" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a63a3"/><stop offset="1" stop-color="#1b3054"/></linearGradient><linearGradient id="lad" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#e08a00"/><stop offset="1" stop-color="#f7c04a"/></linearGradient></defs>
+<rect width="520" height="400" rx="24" fill="url(#lucht)"/>
+<circle cx="430" cy="72" r="64" fill="#f2a516" opacity="0.08"/><circle cx="430" cy="72" r="46" fill="#f2a516" opacity="0.18"/><circle cx="430" cy="72" r="32" fill="#f2a516"/>
+<polygon points="250.0,372.0 449.2,257.0 284.6,162.0 85.5,277.0" fill="#cfe5d6" stroke="none" stroke-width="2" stroke-linejoin="round" />
+<polygon points="250.0,372.0 449.2,257.0 449.2,269.0 250.0,384.0" fill="#a9cdb5" stroke="none" stroke-width="2" stroke-linejoin="round" /><polygon points="250.0,372.0 85.5,277.0 85.5,289.0 250.0,384.0" fill="#b9d8c3" stroke="none" stroke-width="2" stroke-linejoin="round" />
+<polygon points="250.0,330.0 159.1,277.5 159.1,182.5 250.0,235.0" fill="#ffffff" stroke="#1d2521" stroke-width="2" stroke-linejoin="round" />
+<polygon points="250.0,330.0 379.9,255.0 379.9,160.0 250.0,235.0" fill="#e9eeeb" stroke="#1d2521" stroke-width="2" stroke-linejoin="round" />
+<polygon points="159.1,182.5 204.5,146.8 334.4,71.8 289.0,107.5" fill="#7e3226" stroke="#1d2521" stroke-width="2" stroke-linejoin="round" />
+<polygon points="250.0,235.0 159.1,182.5 204.5,146.8" fill="#ffffff" stroke="#1d2521" stroke-width="2" stroke-linejoin="round" />
+<polygon points="250.0,235.0 379.9,160.0 334.4,71.8 204.5,146.8" fill="#a8483a" stroke="#1d2521" stroke-width="2" stroke-linejoin="round" />
+<polygon points="257.4,210.1 289.9,191.4 274.9,162.2 242.4,181.0" fill="url(#pan)" stroke="#dfe7f3" stroke-width="1.5" stroke-linejoin="round" />
+<polygon points="240.6,177.5 273.1,158.7 258.1,129.6 225.6,148.3" fill="url(#pan)" stroke="#dfe7f3" stroke-width="1.5" stroke-linejoin="round" />
+<polygon points="293.8,189.1 326.3,170.4 311.2,141.2 278.8,160.0" fill="url(#pan)" stroke="#dfe7f3" stroke-width="1.5" stroke-linejoin="round" />
+<polygon points="277.0,156.5 309.4,137.7 294.4,108.6 262.0,127.3" fill="url(#pan)" stroke="#dfe7f3" stroke-width="1.5" stroke-linejoin="round" />
+<polygon points="330.2,168.1 362.6,149.4 347.6,120.2 315.1,139.0" fill="url(#pan)" stroke="#dfe7f3" stroke-width="1.5" stroke-linejoin="round" />
+<polygon points="313.3,135.5 345.8,116.7 330.8,87.6 298.3,106.3" fill="url(#pan)" stroke="#dfe7f3" stroke-width="1.5" stroke-linejoin="round" />
+<polygon points="218.2,311.6 193.6,297.4 193.6,239.4 218.2,253.6" fill="#1f6f4a" stroke="#1d2521" stroke-width="2" stroke-linejoin="round" />
+<polygon points="265.6,279.0 298.1,260.2 298.1,230.2 265.6,249.0" fill="#fdf3df" stroke="#1d2521" stroke-width="2" stroke-linejoin="round" />
+<polygon points="321.4,246.8 353.9,228.0 353.9,198.0 321.4,216.8" fill="#fdf3df" stroke="#1d2521" stroke-width="2" stroke-linejoin="round" />
+<polygon points="360.3,226.0 377.6,216.0 367.2,210.0 349.9,220.0" fill="#d9e8de" stroke="#1d2521" stroke-width="2" stroke-linejoin="round" /><polygon points="360.3,272.0 349.9,266.0 349.9,220.0 360.3,226.0" fill="#ffffff" stroke="#1d2521" stroke-width="2" stroke-linejoin="round" /><polygon points="360.3,272.0 377.6,262.0 377.6,216.0 360.3,226.0" fill="#eef4f0" stroke="#1d2521" stroke-width="2" stroke-linejoin="round" />
+<polygon points="362.9,264.5 375.0,257.5 375.0,233.5 362.9,240.5" fill="url(#lad)" stroke="none" stroke-width="2" stroke-linejoin="round" />
+<path d="M369.8 224.5 l-5 8 h5 l-3 7 l8 -10 h-5 z" fill="#1f6f4a"/>
+<polygon points="410.4,220.0 460.6,191.0 434.7,176.0 384.4,205.0" fill="#f3f6f4" stroke="#1d2521" stroke-width="2" stroke-linejoin="round" /><polygon points="410.4,260.0 384.4,245.0 384.4,205.0 410.4,220.0" fill="#ffffff" stroke="#1d2521" stroke-width="2" stroke-linejoin="round" /><polygon points="410.4,260.0 460.6,231.0 460.6,191.0 410.4,220.0" fill="#e3e9e5" stroke="#1d2521" stroke-width="2" stroke-linejoin="round" />
+<ellipse cx="429.5" cy="229.0" rx="13" ry="15" transform="rotate(-30 429.5 229.0)" fill="#eaf4ee" stroke="#1d2521" stroke-width="2"/>
+<circle cx="429.5" cy="229.0" r="3" fill="#1d2521"/>
+<path d="M419.5 203.5 c-4 -5 -4 -10 0 -15" fill="none" stroke="#e0703a" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M435.5 195.5 c-4 -5 -4 -10 0 -15" fill="none" stroke="#e0703a" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M451.5 187.5 c-4 -5 -4 -10 0 -15" fill="none" stroke="#e0703a" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="122.2" y="212.5" width="8" height="54" rx="3" fill="#6b4a2e"/>
+<circle cx="126.2" cy="194.5" r="30" fill="#2e8a5b"/><circle cx="113.2" cy="208.5" r="18" fill="#257a4f"/><circle cx="136.2" cy="180.5" r="14" fill="#3a9b68"/>
+<path d="M396 98 L352 128 M410 112 L372 146" stroke="#f2a516" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 10"/>
+</svg>
