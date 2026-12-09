@@ -20,13 +20,32 @@
     <a class="logo" href="index.html"><img src="logo-icoon.svg" alt="" width="36" height="36"><span class="woord">Batterijen<span>warmte</span><span class="tld">.online</span></span></a>
     <nav class="nav" aria-label="Hoofdmenu">
       <a href="index.html">Home</a>
-      <a href="zonnepanelen.html">Zonnepanelen</a>
-      <a href="thuisbatterij-vergelijken.html">Thuisbatterijen</a>
-      <a href="warmtepomp.html" aria-current="page">Warmtepompen</a>
-      <a href="airco.html">Airco's</a>
-      <a href="isolatie-en-besparen.html">Isolatie</a>
-      <a href="laadpaal.html">Laadpalen</a>
+      <details class="uitklap">
+        <summary class="actief">Onderwerpen</summary>
+        <ul>
+          <li><a href="zonnepanelen.html">Zonnepanelen</a></li>
+          <li><a href="thuisbatterij-vergelijken.html">Thuisbatterijen</a></li>
+          <li><a href="warmtepomp.html" aria-current="page">Warmtepompen</a></li>
+          <li><a href="airco.html">Airco's</a></li>
+          <li><a href="isolatie-en-besparen.html">Isolatie en besparen</a></li>
+          <li><a href="laadpaal.html">Laadpalen</a></li>
+          <li><a href="salderingsregeling-gestopt.html">Einde salderingsregeling</a></li>
+        </ul>
+      </details>
+      <details class="uitklap">
+        <summary>Rekentools</summary>
+        <ul>
+          <li><a href="rekentool-einde-salderen.html">Wat kost het einde van salderen?</a></li>
+          <li><a href="rekentool-thuisbatterij.html">Loont een thuisbatterij?</a></li>
+          <li><a href="zonnepanelen.html#rekentool">Terugverdientijd zonnepanelen</a></li>
+          <li><a href="warmtepomp.html#rekentool">Subsidie warmtepomp</a></li>
+          <li><a href="airco.html#rekentool">Verwarmen met een airco</a></li>
+          <li><a href="isolatie-en-besparen.html#bespaarcheck">Bespaarcheck</a></li>
+          <li><a href="laadpaal.html#rekentool">Terugverdientijd laadpaal</a></li>
+        </ul>
+      </details>
       <a href="energiecontract-vergelijken.html">Energiecontract</a>
+      <a href="over.html">Over mij</a>
     </nav>
   </div>
 </header>
@@ -206,6 +225,13 @@
     </div>
   </div>
 </footer>
+<script>
+(function(){var m=document.querySelectorAll('.nav details');
+function dicht(uit){m.forEach(function(d){if(d!==uit)d.removeAttribute('open');});}
+m.forEach(function(d){d.addEventListener('toggle',function(){if(d.open)dicht(d);});});
+document.addEventListener('click',function(e){if(!e.target.closest('.nav details'))dicht(null);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')dicht(null);});})();
+</script>
 <script src="rekentools.js"></script>
 </body>
 </html>

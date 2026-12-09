@@ -44,6 +44,17 @@ img { max-width: 100%; height: auto; }
 .nav { display: flex; gap: 6px 20px; flex-wrap: wrap; font-size: 0.95rem; }
 .nav a { color: var(--tekst); text-decoration: none; font-weight: 500; }
 .nav a:hover, .nav a[aria-current="page"] { color: var(--groen); }
+.nav { align-items: center; }
+.uitklap { position: relative; }
+.uitklap summary { list-style: none; cursor: pointer; font-weight: 500; color: var(--tekst); display: inline-flex; align-items: center; gap: 4px; padding: 2px 0; }
+.uitklap summary::-webkit-details-marker { display: none; }
+.uitklap summary::after { content: ""; width: 7px; height: 7px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg) translateY(-2px); margin-left: 4px; transition: transform .15s; }
+.uitklap[open] summary::after { transform: rotate(-135deg) translateY(-1px); }
+.uitklap summary:hover, .uitklap summary.actief, .uitklap[open] summary { color: var(--groen); }
+.uitklap summary:focus-visible { outline: 2px solid var(--groen); outline-offset: 3px; border-radius: 4px; }
+.uitklap ul { list-style: none; margin: 0; padding: 8px; position: absolute; top: calc(100% + 10px); left: -12px; z-index: 20; min-width: 260px; background: var(--wit); border: 1px solid var(--lijn); border-radius: var(--radius); box-shadow: 0 12px 28px rgba(21,77,51,0.14); }
+.uitklap li a { display: block; padding: 9px 12px; border-radius: 6px; white-space: nowrap; }
+.uitklap li a:hover { background: var(--groen-licht); color: var(--groen-donker); }
 
 /* Hero */
 .hero { background: linear-gradient(135deg, var(--groen-licht), var(--zon-licht)); padding: 64px 0 56px; }
@@ -154,5 +165,9 @@ th { background: var(--groen-licht); font-weight: 600; }
   section { padding: 40px 0; }
   .tool { padding: 20px; }
   .site-header .wrap { padding-top: 12px; padding-bottom: 12px; }
-  .nav { font-size: 0.9rem; gap: 4px 16px; }
+  .nav { font-size: 0.95rem; gap: 6px 16px; }
+  .uitklap { position: static; }
+  .nav { position: relative; }
+  .uitklap ul { left: 0; right: 0; min-width: 0; top: calc(100% + 6px); }
+  .uitklap li a { white-space: normal; padding: 11px 12px; }
 }
