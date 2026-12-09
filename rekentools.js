@@ -1,4 +1,4 @@
-/* Rekentools Batterijenwarmte.nl - eenvoudige jaarmodellen, alle aannames staan op de pagina. */
+/* Rekentools Batterijenwarmte.online - eenvoudige jaarmodellen, alle aannames staan op de pagina. */
 (function () {
   "use strict";
 

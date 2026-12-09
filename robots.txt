@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://batterijenwarmte.nl/sitemap.xml
+Sitemap: https://batterijenwarmte.online/sitemap.xml
