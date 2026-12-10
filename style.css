@@ -294,3 +294,6 @@ table { border-radius: 12px; overflow: hidden; box-shadow: var(--schaduw-1); }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .js .reveal { opacity: 1; transform: none; }
 }
+
+/* Partnerlink-label */
+.affiliate-label { font-size: .8rem; color: #5c6862; margin: .6rem 0 0; }
