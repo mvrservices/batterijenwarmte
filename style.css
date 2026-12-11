@@ -299,3 +299,4 @@ table { border-radius: 12px; overflow: hidden; box-shadow: var(--schaduw-1); }
 .affiliate-label { font-size: .8rem; color: #5c6862; margin: .6rem 0 0; }
 .cta .knop + .knop { margin-left: 8px; margin-top: 8px; }
 .vergelijker-daisycon { margin: 0 0 24px; min-height: 320px; }
+.product .knop + .knop { margin-left: 8px; margin-top: 8px; }
