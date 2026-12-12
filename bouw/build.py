@@ -241,7 +241,8 @@ TEMPLATE = """<!DOCTYPE html>
 {inhoud}
 </main>
 {footer}
-{scripts}</body>
+{scripts}<script data-goatcounter="https://batterijonline.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
 </html>
 """
 
