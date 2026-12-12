@@ -309,3 +309,9 @@ table { border-radius: 12px; overflow: hidden; box-shadow: var(--schaduw-1); }
 .blog-kaart .artikel-meta { margin: 0; }
 .artikel-meta a { color: inherit; }
 .tabel-bron { font-size: .85rem; color: var(--grijs); }
+.blog-drie { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin-bottom: 16px; }
+.blog-kaart h3 { margin: 4px 0 8px; font-size: 1.15rem; }
+.blog-kaart { display: flex; flex-direction: column; justify-content: flex-start; gap: 0; }
+.blog-kaart .meer { margin-top: auto; padding-top: 6px; }
+.blog-kaart .artikel-meta { margin: 0 0 6px; }
+.blog-kaart p.artikel-meta { flex: 0 0 auto; }
