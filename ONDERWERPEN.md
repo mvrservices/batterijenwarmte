@@ -1,0 +1,24 @@
+# Onderwerpenlijst blog (bijwerken na elk artikel: [x] = gepubliceerd)
+
+- [x] Terugleverkosten 2027 per leverancier: wat houd je netto over?
+- [x] Thuisbatterij met een dynamisch energiecontract: wanneer loont het?
+- [x] Zonnepanelen na 1 januari 2027: 6 opties op een rij
+- [ ] Je eerste jaarafrekening zonder salderen: waar let je op?
+- [ ] Stekkerbatterij aanmelden bij je netbeheerder en veilig gebruiken
+- [ ] Hoeveel zonnestroom gebruik je zelf? Zo meet je je eigen verbruik (P1-meter)
+- [ ] Dynamisch, vast of variabel contract met zonnepanelen: wat past bij jou?
+- [ ] Warmtepomp op zonnestroom: zo stem je ze op elkaar af
+- [ ] ISDE-subsidie 2027: wat verandert er voor warmtepomp en isolatie?
+- [ ] Hybride warmtepomp of volledig elektrisch: welke past bij je huis?
+- [ ] Negatieve stroomprijzen: wat betekenen ze voor jou?
+- [ ] Omvormer uitzetten bij negatieve prijzen: slim of riskant?
+- [ ] Thuisbatterij en brandveiligheid: wat zeggen brandweer en verzekeraars?
+- [ ] Laadpaal en zonnepanelen: slim laden in de praktijk
+- [ ] Airco als verwarming: wat kost het per winter?
+- [ ] Spouwmuurisolatie: kosten, besparing en subsidie
+- [ ] Radiatorfolie, tochtstrips en andere kleine besparingen: wat levert het op?
+- [ ] Zonnepanelen kopen in 2027: verdienen ze zich nog terug?
+- [ ] Energiebelasting 2027: wat verandert er op je rekening?
+- [ ] Netcongestie en jouw zonnepanelen: wat merk je ervan?
+- [ ] Thuisbatterij huren, leasen of kopen?
+- [ ] Wat is een energiemanagementsysteem (HEMS) en heb je het nodig?

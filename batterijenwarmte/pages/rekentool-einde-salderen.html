@@ -1,0 +1,85 @@
+<!--
+titel: Rekentool: wat kost het einde van salderen jou per jaar?
+omschrijving: Bereken met je eigen opwek en verbruik wat het einde van salderen op 1 januari 2027 jou per jaar kost, en wat verbruik verschuiven oplevert.
+script: rekentools.js
+-->
+<article class="artikel">
+  <div class="wrap smal">
+    <h1>Rekentool: wat kost het einde van salderen jou per jaar?</h1>
+    <p class="meta">Rekentool &middot; werkt met jouw eigen cijfers &middot; alle aannames staan onderaan</p>
+
+    <div class="kort-antwoord">
+      <strong>Kort antwoord</strong>
+      Hoeveel je misloopt hangt vooral af van hoeveel stroom je teruglevert en wat je leverancier daarvoor betaalt of rekent. Hoe meer je zelf direct gebruikt, hoe kleiner het verlies.
+    </div>
+
+    <p>Tot en met 2026 mag je teruggeleverde zonnestroom wegstrepen tegen de stroom die je van het net haalt. Vanaf 1 januari 2027 kan dat niet meer. Met deze tool zie je wat dat voor jou betekent.</p>
+
+    <form class="tool" id="tool-salderen" novalidate>
+      <div class="velden">
+        <div class="veld">
+          <label for="s-opwek">Opwek zonnepanelen per jaar</label>
+          <div class="invoer"><input id="s-opwek" name="opwek" type="number" inputmode="decimal" min="0" step="100" value="4000"><span class="eenheid">kWh</span></div>
+          <span class="hulp">Te zien in de app van je omvormer.</span>
+        </div>
+        <div class="veld">
+          <label for="s-verbruik">Totaal stroomverbruik per jaar</label>
+          <div class="invoer"><input id="s-verbruik" name="verbruik" type="number" inputmode="decimal" min="0" step="100" value="3500"><span class="eenheid">kWh</span></div>
+          <span class="hulp">Netafname + wat je direct van je panelen gebruikt.</span>
+        </div>
+        <div class="veld">
+          <label for="s-direct">Deel van je opwek dat je direct gebruikt</label>
+          <div class="invoer"><input id="s-direct" name="direct" type="number" inputmode="decimal" min="0" max="100" step="5" value="30"><span class="eenheid">%</span></div>
+          <span class="hulp">Gemiddeld 25&ndash;35%. Weet je het niet, laat dit staan.</span>
+        </div>
+        <div class="veld">
+          <label for="s-stroomprijs">Stroomprijs per kWh (alles inbegrepen)</label>
+          <div class="invoer"><input id="s-stroomprijs" name="stroomprijs" type="number" inputmode="decimal" min="0" step="0.01" value="0.27"><span class="eenheid">&euro;/kWh</span></div>
+          <span class="hulp">Inclusief energiebelasting en btw.</span>
+        </div>
+        <div class="veld">
+          <label for="s-vergoeding">Terugleververgoeding per kWh</label>
+          <div class="invoer"><input id="s-vergoeding" name="vergoeding" type="number" inputmode="decimal" min="0" step="0.01" value="0.05"><span class="eenheid">&euro;/kWh</span></div>
+          <span class="hulp">Wat je leverancier nu betaalt voor teruggeleverde stroom.</span>
+        </div>
+        <div class="veld">
+          <label for="s-kosten">Terugleverkosten per kWh</label>
+          <div class="invoer"><input id="s-kosten" name="kosten" type="number" inputmode="decimal" min="0" step="0.01" value="0.05"><span class="eenheid">&euro;/kWh</span></div>
+          <span class="hulp">Wat je leverancier rekent voor terugleveren. Geen kosten? Vul 0 in.</span>
+        </div>
+      </div>
+
+      <div class="uitkomst" aria-live="polite">
+        <div class="uitkomst-grid">
+          <div class="getal hoofd"><div class="naam">Wat je per jaar misloopt</div><div class="waarde" id="sal-verlies">&ndash;</div></div>
+          <div class="getal"><div class="naam">Teruglevering per jaar</div><div class="waarde" id="sal-teruglevering">&ndash;</div></div>
+          <div class="getal"><div class="naam">Waarde met saldering</div><div class="waarde" id="sal-met">&ndash;</div></div>
+          <div class="getal"><div class="naam">Waarde zonder saldering</div><div class="waarde" id="sal-zonder">&ndash;</div></div>
+          <div class="getal"><div class="naam">Winst als je 10% meer direct gebruikt</div><div class="waarde" id="sal-verschuiven">&ndash;</div></div>
+        </div>
+        <p class="oordeel" id="sal-oordeel"></p>
+      </div>
+    </form>
+
+    <h2>Wat kun je nu doen?</h2>
+    <ol>
+      <li><strong>Verbruik verschuiven (gratis).</strong> Laat de wasmachine, vaatwasser en droger draaien als de zon schijnt. De tool laat zien wat 10% meer direct verbruik jou oplevert.</li>
+      <li><strong>Je energiecontract vergelijken.</strong> Terugleverkosten en vergoedingen verschillen sterk per leverancier. <a href="energiecontract-vergelijken.html">Vergelijk energiecontracten</a>.</li>
+      <li><strong>Uitrekenen of een batterij loont.</strong> Gebruik de <a href="rekentool-thuisbatterij.html">rekentool thuisbatterij</a> met dezelfde cijfers.</li>
+    </ol>
+
+    <h2>Hoe rekent deze tool?</h2>
+    <ul>
+      <li><strong>Met saldering:</strong> teruggeleverde stroom is tot je eigen netafname evenveel waard als de stroomprijs. Wat je daarboven teruglevert, krijg je vergoed tegen de terugleververgoeding.</li>
+      <li><strong>Zonder saldering:</strong> alle teruggeleverde stroom levert de vergoeding op, min de terugleverkosten.</li>
+      <li>Vaste kosten die niet van je teruglevering afhangen, zoals netbeheerkosten, telt de tool niet mee.</li>
+      <li>Leveranciers moeten tot 2030 minstens 50% van het kale leveringstarief vergoeden voor teruggeleverde stroom. Controleer wat jouw leverancier precies betaalt.</li>
+    </ul>
+
+    <div class="let-op">
+      <strong>Let op:</strong> dit is een vereenvoudigd jaarmodel. Je werkelijke kosten hangen af van je contract, je verbruikspatroon en hoe de tarieven veranderen. Gebruik de uitkomst als richting, niet als exacte rekening.
+    </div>
+
+    <p class="affiliate-melding">Op deze pagina staan links naar partners. Als je via zo'n link een contract afsluit, krijgen wij een vergoeding. De uitkomst van de rekentool verandert daar niet door. <a href="over.html#verdienmodel">Meer over ons verdienmodel</a>.</p>
+  </div>
+</article>

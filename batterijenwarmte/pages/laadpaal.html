@@ -1,0 +1,128 @@
+<!--
+titel: Laadpaal thuis: kosten, laden op zonnestroom en terugverdientijd
+omschrijving: Wat kost een laadpaal thuis, wat bespaar je tegenover openbaar laden en hoe laad je op je eigen zonnestroom? Met ERE-vergoeding en rekentool.
+script: rekentools.js
+-->
+<article class="artikel">
+  <div class="wrap smal">
+    <h1>Laadpaal thuis: kosten, slim laden en terugverdientijd</h1>
+    <p class="meta">Uitleg en rekentool &middot; bijgewerkt december 2026</p>
+
+    <div class="kort-antwoord">
+      <strong>Kort antwoord</strong>
+      Een laadpaal voor thuis kost gemiddeld zo'n &euro;&nbsp;1.600 inclusief installatie. Thuis laden is ongeveer half zo duur als laden aan een openbare laadpaal, dus bij gemiddeld gebruik verdien je hem vaak binnen een paar jaar terug. Met een slimme laadpaal laad je op je eigen zonnestroom of als stroom goedkoop is.
+    </div>
+
+    <div class="inhoud">
+      <strong>Op deze pagina</strong>
+      <ol>
+        <li><a href="#kosten">Wat kost een laadpaal thuis?</a></li>
+        <li><a href="#laadkosten">Thuis laden of openbaar laden?</a></li>
+        <li><a href="#ere">Geld terugkrijgen voor thuis laden (ERE)</a></li>
+        <li><a href="#rekentool">Rekentool: wanneer verdien je je laadpaal terug?</a></li>
+        <li><a href="#kiezen">Waar let je op bij het kiezen?</a></li>
+        <li><a href="#zon">Laden op je eigen zonnestroom</a></li>
+      </ol>
+    </div>
+
+    <h2 id="kosten">Wat kost een laadpaal thuis?</h2>
+    <div class="tabel-scroll">
+    <table>
+      <thead><tr><th>Type</th><th>Prijs inclusief installatie</th></tr></thead>
+      <tbody>
+        <tr><td>Gemiddelde thuislaadpaal</td><td>ca. &euro;&nbsp;1.600</td></tr>
+        <tr><td>Eenvoudige 1-fase laadpaal</td><td>&euro;&nbsp;1.300&ndash;1.800</td></tr>
+        <tr><td>3-fase laadpaal (11 kW) met aanpassingen in de meterkast</td><td>&euro;&nbsp;2.500&ndash;5.000</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="hulp-tekst">Bronnen: <a href="https://www.autoblog.nl/brandstof/elektrisch/laadpaal-voor-thuis" rel="noopener">Autoblog</a> (gemiddelde) en <a href="https://www.homedeal.nl/?p=45973" rel="noopener">Homedeal</a> (1-fase en 3-fase). De prijs hangt vooral af van de afstand tot de meterkast, of je meterkast aangepast moet worden en of er graafwerk nodig is.</p>
+    <p>Je hebt wel een eigen oprit, carport of parkeerplaats nodig. Sommige autofabrikanten bieden bij een nieuwe elektrische auto een laadpaal aan, soms inclusief installatie.</p>
+
+    <h2 id="laadkosten">Thuis laden of openbaar laden?</h2>
+    <div class="tabel-scroll">
+    <table>
+      <thead><tr><th>Waar je laadt</th><th>Prijs per kWh</th></tr></thead>
+      <tbody>
+        <tr><td>Thuis</td><td>je eigen stroomtarief, vaak ca. &euro;&nbsp;0,21&ndash;0,35</td></tr>
+        <tr><td>Openbare laadpaal (langzaam)</td><td>gemiddeld &euro;&nbsp;0,48 in 2025, per gemeente &euro;&nbsp;0,33&ndash;0,70</td></tr>
+        <tr><td>Snellader langs de snelweg</td><td>&euro;&nbsp;0,65&ndash;0,90</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="hulp-tekst">Bronnen: <a href="https://id.nl/mobiliteit/auto/elektrisch-rijden/slimmer-laden-en-minder-betalen-met-independer-houd-je-grip-op-je-elektrische-kil" rel="noopener">ID.nl</a> (thuis), <a href="https://www.anwb.nl/over-anwb/anwb-actueel/persinformatie/persberichten/2026/gemiddelde-laadkosten-per-gemeente-in-2025" rel="noopener">ANWB</a> (openbaar), <a href="https://www.anwb.nl/auto/elektrisch-rijden/kosten/wat-kost-elektrisch-laden" rel="noopener">ANWB</a> (snelladen).</p>
+    <p>Per kilometer komt dat neer op ongeveer 5 cent thuis tegenover 9 cent aan een openbare laadpaal. Let wel: met een eigen laadpaal stijgt je stroomverbruik thuis flink. Kijk daarom ook naar je <a href="energiecontract-vergelijken.html">energiecontract</a>.</p>
+
+    <h2 id="ere">Geld terugkrijgen voor thuis laden (ERE)</h2>
+    <p>Sinds 2026 zijn de kilowatturen die je thuis in je elektrische auto laadt geld waard, via zogenoemde ERE-certificaten (<a href="https://www.anwb.nl/auto/elektrisch-rijden/hoe-kies-je-een-laadpaal-thuis" rel="noopener">ANWB</a>). Volgens <a href="https://www.autoblog.nl/nieuws/vanaf-wanneer-is-een-thuislaadpaal-goedkoper-dan-publiek-laden" rel="noopener">Autoblog</a> levert dat gemiddeld zo'n &euro;&nbsp;0,08 per kWh op. Daarvoor heb je meestal een laadpaal met een gecertificeerde energiemeter nodig en meld je je aan bij een partij die de certificaten voor je verkoopt. Vraag bij aankoop of de laadpaal hiervoor geschikt is.</p>
+
+    <h2 id="rekentool">Rekentool: wanneer verdien je je laadpaal terug?</h2>
+    <form class="tool" id="tool-laad" novalidate>
+      <div class="velden">
+        <div class="veld">
+          <label for="l-km">Kilometers per jaar</label>
+          <div class="invoer"><input id="l-km" name="km" type="number" inputmode="decimal" min="0" step="1000" value="15000"><span class="eenheid">km</span></div>
+        </div>
+        <div class="veld">
+          <label for="l-verbruik">Verbruik van je auto</label>
+          <div class="invoer"><input id="l-verbruik" name="verbruik" type="number" inputmode="decimal" min="5" step="1" value="16"><span class="eenheid">kWh/100 km</span></div>
+          <span class="hulp">Gemiddeld ca. 15&ndash;20 kWh per 100 km.</span>
+        </div>
+        <div class="veld">
+          <label for="l-thuis">Stroomprijs thuis</label>
+          <div class="invoer"><input id="l-thuis" name="thuis" type="number" inputmode="decimal" min="0" step="0.01" value="0.27"><span class="eenheid">&euro;/kWh</span></div>
+          <span class="hulp">Laad je veel op eigen zonnestroom, vul dan een lagere waarde in.</span>
+        </div>
+        <div class="veld">
+          <label for="l-publiek">Prijs openbaar laden</label>
+          <div class="invoer"><input id="l-publiek" name="publiek" type="number" inputmode="decimal" min="0" step="0.01" value="0.48"><span class="eenheid">&euro;/kWh</span></div>
+          <span class="hulp">Landelijk gemiddelde 2025 volgens de ANWB.</span>
+        </div>
+        <div class="veld">
+          <label for="l-ere">ERE-vergoeding</label>
+          <div class="invoer"><input id="l-ere" name="ere" type="number" inputmode="decimal" min="0" step="0.01" value="0.08"><span class="eenheid">&euro;/kWh</span></div>
+          <span class="hulp">Vul 0 in als je hier niet aan meedoet.</span>
+        </div>
+        <div class="veld">
+          <label for="l-prijs">Prijs laadpaal inclusief installatie</label>
+          <div class="invoer"><input id="l-prijs" name="prijs" type="number" inputmode="decimal" min="0" step="100" value="1600"><span class="eenheid">&euro;</span></div>
+        </div>
+      </div>
+      <div class="uitkomst" aria-live="polite">
+        <div class="uitkomst-grid">
+          <div class="getal hoofd"><div class="naam">Besparing per jaar</div><div class="waarde" id="laad-besparing">&ndash;</div></div>
+          <div class="getal hoofd"><div class="naam">Terugverdientijd</div><div class="waarde" id="laad-terug">&ndash;</div></div>
+          <div class="getal"><div class="naam">Laden per jaar</div><div class="waarde" id="laad-kwh">&ndash;</div></div>
+          <div class="getal"><div class="naam">Kosten per km thuis</div><div class="waarde" id="laad-km">&ndash;</div></div>
+        </div>
+        <p class="aannames">Aannames: je laadt alles thuis in plaats van aan een openbare laadpaal. Laadverliezen en eventuele vaste kosten van een laadpas zitten er niet in. Laad je ook af en toe onderweg, dan is de besparing kleiner.</p>
+      </div>
+    </form>
+
+    <h2 id="kiezen">Waar let je op bij het kiezen?</h2>
+    <ul>
+      <li><strong>Stekker:</strong> vrijwel elke moderne elektrische auto heeft een Type 2-aansluiting (ook wel Mennekes).</li>
+      <li><strong>1-fase of 3-fase:</strong> 3-fase laadt sneller, maar is alleen nodig als je auto dat ondersteunt en je meterkast een 3-fase aansluiting heeft.</li>
+      <li><strong>Load balancing:</strong> de laadpaal past het vermogen aan op wat je in huis verbruikt, zodat je stoppen niet doorslaan.</li>
+      <li><strong>Slim laden:</strong> laden op de goedkoopste uren met een dynamisch contract, of op je eigen zonnestroom.</li>
+      <li><strong>Gecertificeerde meter:</strong> handig om laadkosten te declareren bij je werkgever en voor de ERE-vergoeding.</li>
+    </ul>
+
+    <!-- AFFILIATE: zodra je bent goedgekeurd voor een laadpaalprogramma (bijvoorbeeld Coolblue Energie via Awin, of Vandebron voor laadpassen), vervang de link en voeg rel="sponsored nofollow" toe -->
+    <div class="cta">
+      <h3>Vergelijk offertes voor een laadpaal</h3>
+      <p>Vraag een offerte aan bij meerdere installateurs. Vraag naar slim laden, load balancing en of de laadpaal geschikt is voor de ERE-vergoeding.</p>
+      <a class="knop knop-zon" href="energiecontract-vergelijken.html#offertes">Offertes vergelijken</a>
+    </div>
+
+    <h2 id="zon">Laden op je eigen zonnestroom</h2>
+    <p>Sinds het einde van de salderingsregeling is zonnestroom die je zelf gebruikt veel meer waard dan stroom die je teruglevert. Een elektrische auto is daarvoor ideaal: de accu is groot en je kunt hem overdag laden als de zon schijnt.</p>
+    <ul>
+      <li>Kies een laadpaal die kan laden op <strong>overschot aan zonnestroom</strong>: hij meet wat je teruglevert en laadt de auto met precies dat vermogen.</li>
+      <li>Combineer met een <strong>dynamisch contract</strong> om in de winter op de goedkoopste uren te laden.</li>
+      <li>Reken uit wat dit doet voor je panelen met de <a href="zonnepanelen.html#rekentool">rekentool zonnepanelen</a>: vul een hoger percentage eigen verbruik in.</li>
+    </ul>
+
+    <p class="affiliate-melding">Op deze pagina kunnen links staan naar partners, zoals offerteplatforms, winkels en energieleveranciers. Als je via zo'n link iets aanvraagt of koopt, kunnen wij een vergoeding krijgen. Dat heeft geen invloed op onze uitleg of de uitkomst van de rekentool. <a href="over.html#verdienmodel">Meer over ons verdienmodel</a>.</p>
+  </div>
+</article>
