@@ -8,7 +8,7 @@ UIT="$(mktemp -d)"
 python3 "$HIER/bouw/build.py" "$HIER/batterijenwarmte/pages" "$UIT"
 MAIN="$(mktemp -d)"
 git -C "$HIER" fetch -q origin main
-git -C "$HIER" worktree add -q "$MAIN" origin/main
+git -C "$HIER" worktree add -q --detach "$MAIN" FETCH_HEAD
 cp -r "$UIT"/. "$MAIN"/
 git -C "$MAIN" add -A
 if git -C "$MAIN" diff --cached --quiet; then echo "Geen wijzigingen op de site."; else
