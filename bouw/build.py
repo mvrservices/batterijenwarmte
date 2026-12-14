@@ -231,7 +231,11 @@ TEMPLATE = """<!DOCTYPE html>
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Batterijenwarmte.online: thuisbatterij, warmtepomp of ander contract? Reken het zelf uit.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="logo-icoon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/logo-icoon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#1f6f4a">
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.className=document.documentElement.className.replace("js-uit","js");</script>
 {extra_head}</head>
@@ -316,7 +320,7 @@ def main():
         if not meta.get("noindex"):
             pagina_namen.append((pad.name, meta.get("bijgewerkt") or meta.get("datum")))
 
-    for extra in ["style.css", "rekentools.js", "logo-icoon.svg", "hero.svg", "effecten.js", "iconen.svg", "og-afbeelding.jpg"]:
+    for extra in ["style.css", "rekentools.js", "logo-icoon.svg", "hero.svg", "effecten.js", "iconen.svg", "og-afbeelding.jpg", "favicon.ico", "apple-touch-icon.png", "icoon-192.png", "icoon-512.png", "site.webmanifest"]:
         shutil.copy(SRC.parent / extra, OUT / extra)
 
     vandaag = date.today().isoformat()
