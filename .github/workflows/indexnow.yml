@@ -14,7 +14,11 @@ jobs:
         run: |
           KEY="67cf6b8461be1bba1d5018b1344bdcab"
           HOST="batterijenwarmte.online"
-          URLS=$(git diff --name-only HEAD~1 HEAD -- '*.html' | grep -v '^404.html$' | sed -e 's/\.html$//' -e 's/^index$//' | sed "s#^#https://$HOST/#")
+          if git log -1 --format=%s | grep -q '\[alles\]'; then
+            URLS=$(grep -o '<loc>[^<]*' sitemap.xml | sed 's/<loc>//')
+          else
+            URLS=$(git diff --name-only HEAD~1 HEAD -- '*.html' | grep -v '^404.html$' | sed -e 's/\.html$//' -e 's/^index$//' | sed "s#^#https://$HOST/#")
+          fi
           if [ -z "$URLS" ]; then echo "Geen gewijzigde pagina's."; exit 0; fi
           echo "$URLS"
           LIJST=$(echo "$URLS" | python3 -c 'import sys,json;print(json.dumps([l.strip() for l in sys.stdin if l.strip()]))')
