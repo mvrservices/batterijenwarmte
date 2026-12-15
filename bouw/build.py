@@ -117,6 +117,14 @@ def laatste_artikelen(artikelen, aantal=3) -> str:
     return '<div class="blog-lijst blog-drie">\n' + "\n".join(kaarten) + '\n    </div>'
 
 
+def mini_css(tekst: str) -> str:
+    """Eenvoudige verkleining: commentaar en overbodige witruimte weg."""
+    tekst = re.sub(r"/\*.*?\*/", "", tekst, flags=re.S)
+    tekst = re.sub(r"\s+", " ", tekst)
+    tekst = re.sub(r"\s*([{};:,>])\s*", r"\1", tekst)
+    return tekst.replace(";}", "}").strip()
+
+
 def blog_overzicht(artikelen) -> str:
     kaarten = []
     for naam, meta in artikelen:
@@ -236,7 +244,7 @@ TEMPLATE = """<!DOCTYPE html>
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#1f6f4a">
-<link rel="stylesheet" href="style.css">
+<style>{css}</style>
 <script>document.documentElement.className=document.documentElement.className.replace("js-uit","js");</script>
 {extra_head}</head>
 <body>
@@ -273,6 +281,7 @@ def main():
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir(parents=True)
+    css = mini_css((SRC.parent / "style.css").read_text(encoding="utf-8"))
     pagina_namen = []
     bronnen = []
     artikelen = []
@@ -315,6 +324,7 @@ def main():
             inhoud=inhoud.strip(),
             footer=FOOTER.replace("{jaar}", str(date.today().year)),
             scripts=scripts,
+            css=css,
         )
         (OUT / pad.name).write_text(html, encoding="utf-8")
         if not meta.get("noindex"):
