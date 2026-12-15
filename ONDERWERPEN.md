@@ -18,7 +18,7 @@
 - [ ] Spouwmuurisolatie: kosten, besparing en subsidie
 - [ ] Radiatorfolie, tochtstrips en andere kleine besparingen: wat levert het op?
 - [ ] Zonnepanelen kopen in 2027: verdienen ze zich nog terug?
-- [ ] Energiebelasting 2027: wat verandert er op je rekening?
+- [x] Energiebelasting 2027: wat verandert er op je rekening?
 - [ ] Netcongestie en jouw zonnepanelen: wat merk je ervan?
 - [ ] Thuisbatterij huren, leasen of kopen?
 - [ ] Wat is een energiemanagementsysteem (HEMS) en heb je het nodig?
