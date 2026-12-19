@@ -1,0 +1,30 @@
+{
+  "slug": "jaarafrekening-zonder-salderen",
+  "titel": "Salderen stopt: doe dit met je meter op 31 december",
+  "thumbnail": {"label": "Einde salderen 2027", "groot": "31 december:", "accent": "foto van je meter", "onder": "Je jaarafrekening valt in tweeën", "grootte": 120},
+  "eind": {"kop": "Reken het zelf uit", "url": "batterijenwarmte.online/rekentool-einde-salderen"},
+  "scenes": [
+    {"hoofdstuk": "Opening", "beeld": "thumbnail",
+     "tekst": "Op één januari tweeduizend zevenentwintig stopt de salderingsregeling. Je eerste jaarafrekening daarna valt in twee stukken. In deze video zie je wat je rond de jaarwisseling met je meter doet, en waar je later op je afrekening let."},
+    {"hoofdstuk": "Waarom je afrekening in tweeën valt", "beeld": {"pagina": "blog-jaarafrekening-zonder-salderen.html", "naar": "tekst:Waarom je afrekening in twee stukken", "hoogte": 0.12},
+     "tekst": "Je verbruiksjaar loopt meestal niet van januari tot december, maar van jaarnota tot jaarnota. Krijg je je afrekening bijvoorbeeld in april, dan staan daar maanden uit tweeduizend zesentwintig én uit tweeduizend zevenentwintig op."},
+    {"beeld": {"pagina": "blog-jaarafrekening-zonder-salderen.html", "naar": "tekst:Voor die twee stukken gelden", "hoogte": 0.25, "markeer": ["tekst:Voor die twee stukken gelden"]},
+     "tekst": "Tot en met eenendertig december wordt je teruglevering nog weggestreept tegen je verbruik. Vanaf één januari betaal je energiebelasting over alle stroom die je van het net haalt. Voor wat je teruglevert krijg je dan een terugleververgoeding. Je leverancier moet je verbruik daarom splitsen. Dat schrijft de ACM voor."},
+    {"hoofdstuk": "Je meterstand rond 1 januari", "beeld": {"pagina": "blog-jaarafrekening-zonder-salderen.html", "naar": "tekst:Je meterstand rond 1 januari", "hoogte": 0.12},
+     "tekst": "Wat moet je met je meter doen? Heb je een slimme meter die op afstand wordt uitgelezen, dan hoef je meestal niets te doen. De stand van één januari wordt dan automatisch gebruikt."},
+    {"beeld": {"pagina": "blog-jaarafrekening-zonder-salderen.html", "naar": "tekst:Digitale meter, of een slimme meter", "hoogte": 0.3, "markeer": ["tekst:Digitale meter, of een slimme meter"]},
+     "tekst": "Heb je een digitale meter, of staat de communicatie van je slimme meter uit? Dan geef je de standen zelf door. Er staan vier telwerken op. Eén en twee zijn je verbruik, drie en vier je teruglevering. Schrijf ze alle vier op."},
+    {"beeld": {"pagina": "blog-jaarafrekening-zonder-salderen.html", "naar": "tekst:Mijn advies voor iedereen", "hoogte": 0.35, "markeer": ["tekst:Mijn advies voor iedereen"]},
+     "tekst": "En dit geldt voor iedereen, ook met een slimme meter: maak op oudejaarsdag of nieuwjaarsdag een foto van het display van je meter. Het kost een minuut. Klopt je afrekening straks niet, dan heb je iets om naast te leggen."},
+    {"hoofdstuk": "Je termijnbedrag", "beeld": {"pagina": "blog-jaarafrekening-zonder-salderen.html", "naar": "tekst:Je termijnbedrag: nu al kijken", "hoogte": 0.12, "markeer": ["tekst:De Consumentenbond rekent het voor"], "markeer_vanaf": 5},
+     "tekst": "Kijk ook nu al naar je termijnbedrag. Zonder salderen betaal je meer voor de stroom die je 's avonds en in de winter van het net haalt. De Consumentenbond rekende een voorbeeld door. Daar was het verschil vierhonderdvijfentwintig euro per jaar. Is je voorschot te laag, dan betaal je dat bij de afrekening in één keer bij."},
+    {"hoofdstuk": "Je controlelijst", "beeld": {"pagina": "blog-jaarafrekening-zonder-salderen.html", "naar": "tekst:Je controlelijst voor de afrekening", "hoogte": 0.12},
+     "tekst": "Is je afrekening binnen? Controleer dan vijf dingen. Klopt de meterstand op de knip met je foto? Is er tot en met eenendertig december nog gesaldeerd? Betaal je daarna energiebelasting over alle afgenomen stroom? Kloppen de tarieven per periode? En geldt er voor jouw contract een afwijkende afspraak?"},
+    {"beeld": {"pagina": "blog-jaarafrekening-zonder-salderen.html", "naar": "tekst:Klopt er iets niet, meld het", "hoogte": 0.4, "markeer": ["tekst:Klopt er iets niet, meld het"]},
+     "tekst": "Klopt er iets niet, meld het dan eerst bij je leverancier. Kom je er samen niet uit, dan kun je terecht bij de Geschillencommissie Energie."},
+    {"hoofdstuk": "Reken het zelf uit", "beeld": {"pagina": "rekentool-einde-salderen.html", "naar": "input[name=opwek]", "hoogte": 0.3, "markeer": ["input[name=opwek]", "input[name=verbruik]"], "markeer_vanaf": 3},
+     "tekst": "Wil je weten hoeveel het einde van salderen jou kost? Gebruik dan de gratis rekentool. Je vult je jaaropwek in uit de app van je omvormer, en je totale stroomverbruik. Daarna zie je meteen wat je vanaf tweeduizend zevenentwintig misloopt."},
+    {"beeld": "eind",
+     "tekst": "De link staat in de beschrijving, net als het hele artikel met alle bronnen. Op de site staan ook partnerlinks. Stap je via zo'n link over, dan krijgt de site een kleine vergoeding. De uitkomst van de rekentool verandert daar niet door."}
+  ]
+}
