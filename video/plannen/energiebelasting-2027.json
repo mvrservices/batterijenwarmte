@@ -1,0 +1,30 @@
+{
+  "slug": "energiebelasting-2027",
+  "titel": "Energiebelasting 2027: dit verandert er op je rekening",
+  "thumbnail": {"label": "Energiebelasting 2027", "groot": "Gas duurder,", "accent": "stroom goedkoper", "onder": "Met zonnepanelen: iets anders", "grootte": 120},
+  "eind": {"kop": "Lees het hele artikel", "url": "batterijenwarmte.online/blog-energiebelasting-2027", "onder": "Met alle bronnen · link in de beschrijving"},
+  "scenes": [
+    {"hoofdstuk": "Opening", "beeld": "thumbnail",
+     "tekst": "Op één januari tweeduizend zevenentwintig verandert de energiebelasting. Gas wordt iets duurder, stroom iets goedkoper. Voor de meeste huishoudens scheelt dat maar een paar euro. Heb je zonnepanelen, dan speelt er iets veel groters. In deze video zie je wat er op je rekening verandert."},
+    {"hoofdstuk": "De nieuwe tarieven", "beeld": {"pagina": "blog-energiebelasting-2027.html", "naar": "tekst:De tarieven voor 2027 op een rij", "hoogte": 0.12, "markeer": ["table"], "markeer_vanaf": 3},
+     "tekst": "Eerst de tarieven. De energiebelasting op gas gaat van tweeënzeventig komma achtenzestig naar vierenzeventig komma zevenenvijftig cent per kuub. Op stroom daalt hij van elf komma nul acht naar tien komma vijfenzestig cent per kilowattuur. Die bedragen zijn inclusief btw."},
+    {"beeld": {"pagina": "blog-energiebelasting-2027.html", "naar": "table", "hoogte": 0.2, "markeer": ["table"]},
+     "tekst": "De vaste korting op je rekening, de vermindering energiebelasting, blijft bijna gelijk. In tweeduizend zevenentwintig is dat zeshonderdachtentwintig euro per jaar."},
+    {"hoofdstuk": "Zonder zonnepanelen", "beeld": {"pagina": "blog-energiebelasting-2027.html", "naar": "tekst:Wat merk je ervan zonder zonnepanelen", "hoogte": 0.12, "markeer": ["tekst:Dat is zo'n"], "markeer_vanaf": 6},
+     "tekst": "Wat merk je ervan zonder zonnepanelen? Weinig. Neem een huishouden met duizend kuub gas en tweeduizend vijfhonderd kilowattuur stroom per jaar. Aan energiebelasting betaalt dat in tweeduizend zevenentwintig zo'n acht euro meer dan nu."},
+    {"beeld": {"pagina": "blog-energiebelasting-2027.html", "naar": "tekst:De grotere stijging zit in de netbeheerkosten", "hoogte": 0.3, "markeer": ["tekst:De grotere stijging zit in de netbeheerkosten"]},
+     "tekst": "De grotere stijging zit in de netbeheerkosten. Volgens de ACM betaalt een gemiddeld huishouden in tweeduizend zevenentwintig ongeveer negenentachtig euro meer voor het transport van stroom, en tweeënvijftig euro meer voor gas. Samen met de belasting is dat voor het voorbeeldhuishouden zo'n honderdvijftig euro per jaar extra."},
+    {"hoofdstuk": "Met een warmtepomp", "beeld": {"pagina": "blog-energiebelasting-2027.html", "naar": "tekst:Met een warmtepomp of zonder gas", "hoogte": 0.12, "markeer": ["tekst:Hier werkt de wijziging in je voordeel"], "markeer_vanaf": 2},
+     "tekst": "Gebruik je geen gas meer, bijvoorbeeld met een warmtepomp? Dan werkt de wijziging in je voordeel. Een volledig elektrisch huis met zesduizend kilowattuur per jaar betaalt ongeveer zesentwintig euro minder energiebelasting. De hogere netbeheerkosten voor stroom betaal je wel gewoon."},
+    {"hoofdstuk": "Met zonnepanelen", "beeld": {"pagina": "blog-energiebelasting-2027.html", "naar": "tekst:Met zonnepanelen: hier zit het echte verschil", "hoogte": 0.12, "markeer": ["tekst:Tot en met 31 december 2026 streep je"], "markeer_vanaf": 3},
+     "tekst": "Met zonnepanelen zit hier het echte verschil. Tot en met eenendertig december streep je teruggeleverde stroom weg tegen stroom van het net. Over dat deel betaal je geen energiebelasting. Vanaf één januari stopt dat. Elke kilowattuur die je 's avonds of in de winter van het net haalt, krijgt dan de volle tien komma vijfenzestig cent belasting erbovenop."},
+    {"beeld": {"pagina": "blog-energiebelasting-2027.html", "naar": "tekst:Een rekenvoorbeeld. Stel dat je", "hoogte": 0.3, "markeer": ["tekst:Een rekenvoorbeeld. Stel dat je"]},
+     "tekst": "Een rekenvoorbeeld. Haalde je tweeduizend kilowattuur van het net die je helemaal kon salderen? Dan betaal je daarover in tweeduizend zevenentwintig tweehonderddertien euro energiebelasting. De lagere belasting op stroom scheelt je op diezelfde stroom nog geen negen euro."},
+    {"hoofdstuk": "Thuisbatterij", "beeld": {"pagina": "blog-energiebelasting-2027.html", "naar": "tekst:Thuisbatterij: geen dubbele belasting meer", "hoogte": 0.12, "markeer": ["tekst:Er zit wel een maar aan"], "markeer_vanaf": 6},
+     "tekst": "Heb je een thuisbatterij? Vanaf één januari mogen leveranciers voorkomen dat je dubbel energiebelasting betaalt over stroom die je alleen opslaat en weer teruglevert. Maar ze zijn niet verplicht om mee te doen. Vraag dus bij je leverancier na of hij die correctie toepast."},
+    {"hoofdstuk": "Wat kun je nu doen", "beeld": {"pagina": "blog-energiebelasting-2027.html", "naar": "tekst:Wat kun je nu doen?", "hoogte": 0.12, "markeer": ["tekst:Verschuif verbruik naar de middag"], "markeer_vanaf": 5},
+     "tekst": "Wat kun je nu doen? Kijk of je termijnbedrag past bij je verbruik zonder salderen. Vergelijk je contract op teruglevering, want de belasting is overal gelijk, de terugleverkosten niet. En verschuif verbruik naar de middag. Elke kilowattuur zonnestroom die je zelf gebruikt, scheelt je ook de belasting."},
+    {"beeld": "eind",
+     "tekst": "De link naar het hele artikel met alle bronnen staat in de beschrijving, net als de rekentool einde salderen. Op de site staan ook partnerlinks. Stap je via zo'n link over, dan krijgt de site een kleine vergoeding. De uitkomst van de rekentool verandert daar niet door."}
+  ]
+}
