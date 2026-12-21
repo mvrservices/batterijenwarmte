@@ -154,7 +154,7 @@ th { background: var(--groen-licht); font-weight: 600; }
 .site-footer { background: #17211c; color: #c9d3cd; padding: 44px 0 32px; font-size: 0.93rem; margin-top: 40px; }
 .site-footer a { color: #e6ede9; }
 .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; margin-bottom: 28px; }
-.site-footer h4 { color: var(--wit); margin: 0 0 10px; font-size: 1rem; }
+.site-footer .footer-kop { color: var(--wit); margin: 0 0 10px; font-size: 1rem; font-weight: 700; }
 .site-footer ul { list-style: none; padding: 0; margin: 0; }
 .site-footer li { margin-bottom: 6px; }
 .footer-onder { border-top: 1px solid #2c3a33; padding-top: 18px; font-size: 0.85rem; }
