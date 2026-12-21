@@ -188,11 +188,11 @@ FOOTER = """<footer class="site-footer">
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <h4>Batterijenwarmte.online</h4>
+        <p class="footer-kop">Batterijenwarmte.online</p>
         <p>Eerlijke uitleg en rekentools over thuisbatterijen, warmtepompen en energiecontracten. Ook als iets n&iacute;et loont.</p>
       </div>
       <div>
-        <h4>Rekentools</h4>
+        <p class="footer-kop">Rekentools</p>
         <ul>
           <li><a href="rekentool-thuisbatterij.html">Verdient een thuisbatterij zich terug?</a></li>
           <li><a href="rekentool-einde-salderen.html">Wat kost het einde van salderen?</a></li>
@@ -205,7 +205,7 @@ FOOTER = """<footer class="site-footer">
         </ul>
       </div>
       <div>
-        <h4>Over deze site</h4>
+        <p class="footer-kop">Over deze site</p>
         <ul>
           <li><a href="salderingsregeling-gestopt.html">Salderingsregeling stopt: wat nu?</a></li>
           <li><a href="blog.html">Blog</a></li>
