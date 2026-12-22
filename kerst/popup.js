@@ -19,8 +19,9 @@
     '.bwk button{display:block;width:100%;min-height:48px;padding:0 18px;border-radius:10px;font:700 16px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;cursor:pointer}' +
     '.bwk .geluid{border:0;background:#f2a516;color:#1d2521}.bwk .geluid:hover{background:#ffbb3d}' +
     '.bwk .dicht{margin-top:10px;border:1px solid #1f6f4a;background:#fff;color:#1f6f4a}.bwk .dicht:hover{background:#e8f3ec}' +
+    '.bwk p.info{margin:16px 0 0;font-size:13.5px;line-height:1.45;color:#5c6862}.bwk p.info a{color:#1f6f4a;text-decoration:underline;text-underline-offset:2px}' +
     '.bwk button:focus-visible{outline:3px solid #154d33;outline-offset:3px}' +
-    '@media(max-width:640px){.bwk{width:min(400px,calc(100vw - 28px))}.bwk-in{grid-template-columns:minmax(0,1fr)}.bwk video{aspect-ratio:auto;height:44vh;height:44dvh;object-position:50% 30%;object-fit:contain}.bwk-t{padding:18px 20px 20px;text-align:center}.bwk-t img{display:none}.bwk h2{font-size:23px;margin-bottom:8px}.bwk p{font-size:15px;line-height:1.45;margin-bottom:14px}.bwk button{min-height:46px}}';
+    '@media(max-width:640px){.bwk{width:min(400px,calc(100vw - 28px))}.bwk-in{grid-template-columns:minmax(0,1fr)}.bwk video{aspect-ratio:auto;height:44vh;height:44dvh;object-position:50% 30%;object-fit:contain}.bwk-t{padding:18px 20px 20px;text-align:center}.bwk-t img{display:none}.bwk h2{font-size:23px;margin-bottom:8px}.bwk p{font-size:15px;line-height:1.45;margin-bottom:14px}.bwk button{min-height:46px}.bwk p.info{margin:12px 0 0;font-size:13px}.bwk video{height:38vh;height:38dvh}}';
   document.head.appendChild(css);
 
   var d = document.createElement('dialog');
@@ -32,7 +33,7 @@
     '<h2 id="bwk-titel">Fijne kerstdagen en een zonnig 2027</h2>' +
     '<p>Bedankt voor je bezoek in 2026. Ik wens jou en iedereen die je lief is warme feestdagen en een gezond nieuw jaar.<br><b>Michel</b></p>' +
     '<button type="button" class="geluid">Speel af met geluid</button>' +
-    '<button type="button" class="dicht">Verder naar de website</button></div></div>';
+    '<button type="button" class="dicht">Verder naar de website</button><p class="info">Alle uitleg en rekentools vind je gratis op de site. Ik verdien aan affiliatelinks, jij betaalt niets extra. <a href="/over.html#verdienmodel">Zo werkt dat</a>.</p></div></div>';
   document.body.appendChild(d);
 
   var v = d.querySelector('video'), g = d.querySelector('.geluid'), vast = '';
