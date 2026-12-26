@@ -31,7 +31,24 @@
   var CYCLI_PER_JAAR = 250;   // dagen met genoeg zon om (deels) vol te laden
   var LEVENSDUUR = 12;        // jaar, voorzichtige schatting
 
+  // Voorbeelden per soort batterij; bronnen staan op de pagina.
+  var VOORBEELD = {
+    stekker: { capaciteit: "5", prijs: "1200" },
+    vast: { capaciteit: "10", prijs: "4700" }
+  };
+
+  // Wisselt het voorbeeld, maar laat zelf ingevulde waarden staan.
+  function kiesVoorbeeld(form) {
+    var nieuw = VOORBEELD[form.elements["soort"].value];
+    ["capaciteit", "prijs"].forEach(function (naam) {
+      var veld = form.elements[naam];
+      if (veld.value === VOORBEELD.stekker[naam] || veld.value === VOORBEELD.vast[naam]) veld.value = nieuw[naam];
+    });
+  }
+
   function berekenBatterij(form) {
+    var soort = form.elements["soort"];
+    var vast = !soort || soort.value === "vast";
     var opwek = Math.max(0, waarde(form, "opwek"));
     var verbruik = Math.max(0, waarde(form, "verbruik"));
     var directPct = Math.min(100, Math.max(0, waarde(form, "direct"))) / 100;
@@ -68,7 +85,7 @@
     zet("bat-netto", euro.format(netto));
 
     if (terug <= 8) {
-      oordeel("bat-oordeel", "goed", "Gunstig: de batterij verdient zich ruim binnen de levensduur terug. Vraag wel meerdere offertes aan en reken opnieuw met de echte prijs.");
+      oordeel("bat-oordeel", "goed", "Gunstig: de batterij verdient zich ruim binnen de levensduur terug. " + (vast ? "Vraag wel meerdere offertes aan en reken opnieuw met de echte prijs." : "Vergelijk wel eerst een paar winkels en modellen, en reken opnieuw met de echte prijs."));
     } else if (terug <= LEVENSDUUR) {
       oordeel("bat-oordeel", "matig", "Twijfelgeval: je verdient de batterij terug, maar met weinig marge. Een lagere prijs, een dynamisch contract of hogere terugleverkosten maken het verschil.");
     } else {
@@ -209,6 +226,10 @@
     functie(form);
   }
 
+  var batterijForm = document.getElementById("tool-batterij");
+  if (batterijForm && batterijForm.elements["soort"]) {
+    batterijForm.elements["soort"].addEventListener("change", function () { kiesVoorbeeld(batterijForm); });
+  }
   koppel("tool-batterij", berekenBatterij);
   koppel("tool-salderen", berekenSalderen);
   koppel("tool-isde", berekenIsde);
