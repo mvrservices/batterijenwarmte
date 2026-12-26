@@ -216,7 +216,7 @@ FOOTER = """<footer class="site-footer">
       </div>
     </div>
     <div class="footer-onder">
-      &copy; {jaar} Batterijenwarmte.online &middot; Deze site bevat affiliatelinks: als je via een link een contract of product afneemt, krijgen wij een vergoeding. Jij betaalt niets extra. <a href="over.html#verdienmodel">Lees hoe dat werkt</a>.
+      &copy; {jaar} Batterijenwarmte.online &middot; Deze site bevat affiliatelinks: als je via een link een contract of product afneemt, krijg ik een vergoeding. Jij betaalt niets extra. <a href="over.html#verdienmodel">Lees hoe dat werkt</a>.
     </div>
   </div>
 </footer>"""
