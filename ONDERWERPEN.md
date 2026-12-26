@@ -3,10 +3,10 @@
 - [x] Terugleverkosten 2027 per leverancier: wat houd je netto over?
 - [x] Thuisbatterij met een dynamisch energiecontract: wanneer loont het?
 - [x] Zonnepanelen na 1 januari 2027: 6 opties op een rij
-- [ ] Je eerste jaarafrekening zonder salderen: waar let je op?
+- [x] Je eerste jaarafrekening zonder salderen: waar let je op?
 - [ ] Stekkerbatterij aanmelden bij je netbeheerder en veilig gebruiken
 - [ ] Hoeveel zonnestroom gebruik je zelf? Zo meet je je eigen verbruik (P1-meter)
-- [ ] Dynamisch, vast of variabel contract met zonnepanelen: wat past bij jou?
+- [x] Dynamisch, vast of variabel contract met zonnepanelen: wat past bij jou?
 - [ ] Warmtepomp op zonnestroom: zo stem je ze op elkaar af
 - [ ] ISDE-subsidie 2027: wat verandert er voor warmtepomp en isolatie?
 - [ ] Hybride warmtepomp of volledig elektrisch: welke past bij je huis?
