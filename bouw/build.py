@@ -96,7 +96,8 @@ SITE_SCHEMA = (
             {"@type": "Organization", "@id": DOMEIN + "/#organisatie",
              "name": "Batterijenwarmte.online", "url": DOMEIN + "/",
              "logo": DOMEIN + "/logo-icoon.svg", "email": "info@batterijenwarmte.online",
-             "founder": {"@type": "Person", "name": "Michel"}},
+             "founder": {"@type": "Person", "@id": DOMEIN + "/over#michel", "name": "Michel",
+                         "url": DOMEIN + "/over"}},
         ],
     }, ensure_ascii=False)
     + "</script>\n"
@@ -277,6 +278,96 @@ def canonical(naam: str) -> str:
     return f"{DOMEIN}/{naam[:-5]}"
 
 
+# Structured data voor gewone pagina's: korte naam in het kruimelpad
+KRUIMEL = {
+    "airco.html": "Airco's",
+    "blog.html": "Blog",
+    "energiecontract-vergelijken.html": "Energiecontract vergelijken",
+    "isolatie-en-besparen.html": "Isolatie en besparen",
+    "laadpaal.html": "Laadpalen",
+    "over.html": "Over mij",
+    "privacy.html": "Privacy en cookies",
+    "rekentool-einde-salderen.html": "Rekentool einde salderen",
+    "rekentool-thuisbatterij.html": "Rekentool thuisbatterij",
+    "thuisbatterij-vergelijken.html": "Thuisbatterijen vergelijken",
+    "warmtepomp.html": "Warmtepompen",
+    "zonnepanelen.html": "Zonnepanelen",
+}
+
+
+def platte_tekst(stuk: str) -> str:
+    return htmlmod.unescape(re.sub(r"<[^>]+>", "", stuk)).strip()
+
+
+def pagina_schema(naam, meta, inhoud, artikelen) -> str:
+    """WebPage, kruimelpad, maker en (als die er is) rekentool, modellenlijst of blog."""
+    url = canonical(naam)
+    org = {"@id": DOMEIN + "/#organisatie"}
+    maker = {"@id": DOMEIN + "/over#michel"}
+    h1 = platte_tekst(re.search(r"<h1[^>]*>(.*?)</h1>", inhoud, re.S)[1])
+    pagina = {
+        "@type": {"over.html": "AboutPage", "blog.html": "CollectionPage"}.get(naam, "WebPage"),
+        "@id": url + "#pagina", "url": url, "name": h1,
+        "description": htmlmod.unescape(meta["omschrijving"]), "inLanguage": "nl-NL",
+        "isPartOf": {"@id": DOMEIN + "/#website"}, "publisher": org,
+        "breadcrumb": {"@id": url + "#kruimelpad"},
+    }
+    if meta.get("bijgewerkt"):
+        pagina["dateModified"] = meta["bijgewerkt"]
+    organisatie = {"@type": "Organization", "@id": org["@id"], "name": "Batterijenwarmte.online", "url": DOMEIN + "/"}
+    graaf = [pagina, {
+        "@type": "BreadcrumbList", "@id": url + "#kruimelpad", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": DOMEIN + "/"},
+            {"@type": "ListItem", "position": 2, "name": KRUIMEL[naam], "item": url}],
+    }, organisatie]
+    if naam != "privacy.html":
+        persoon = {"@type": "Person", "@id": maker["@id"], "name": "Michel", "url": DOMEIN + "/over"}
+        if naam == "over.html":
+            persoon["description"] = ("Maker van Batterijenwarmte.online. Werkt in de energiebranche en heeft "
+                                      "thuis zelf zonnepanelen en een warmtepomp.")
+            organisatie.update({"email": "info@batterijenwarmte.online", "founder": maker})
+            pagina["mainEntity"] = org
+        elif naam != "blog.html":
+            pagina["author"] = maker
+        graaf.append(persoon)
+    if '<form class="tool"' in inhoud:
+        kop = re.search(r'<h2 id="(rekentool|bespaarcheck)">(.*?)</h2>', inhoud, re.S)
+        titel = re.sub(r"^Rekentool: ", "", platte_tekst(kop[2]) if kop else h1)
+        graaf.append({
+            "@type": "WebApplication", "@id": url + "#tool", "name": titel[0].upper() + titel[1:],
+            "url": url + ("#" + kop[1] if kop else ""), "applicationCategory": "FinanceApplication",
+            "operatingSystem": "Alle", "browserRequirements": "JavaScript", "inLanguage": "nl-NL",
+            "isAccessibleForFree": True, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
+            "publisher": org})
+        pagina["hasPart" if kop else "mainEntity"] = {"@id": url + "#tool"}
+    if naam == "thuisbatterij-vergelijken.html":
+        modellen = re.findall(r'<tr><td><a href="#([\w-]+)">(.*?)</a>', inhoud)
+        graaf.append({
+            "@type": "ItemList", "@id": url + "#modellen-lijst", "name": "Vergeleken stekkerbatterijen",
+            "numberOfItems": len(modellen), "itemListElement": [
+                {"@type": "ListItem", "position": i, "name": platte_tekst(t), "url": f"{url}#{a}"}
+                for i, (a, t) in enumerate(modellen, 1)]})
+        pagina["mainEntity"] = {"@id": url + "#modellen-lijst"}
+    if naam == "blog.html":
+        graaf.append({
+            "@type": "Blog", "@id": url + "#blog", "name": "Blog Batterijenwarmte.online", "url": url,
+            "inLanguage": "nl-NL", "publisher": org, "blogPost": [
+                {"@type": "BlogPosting", "headline": htmlmod.unescape(m["kop"]), "url": canonical(n),
+                 "datePublished": m["datum"], "author": maker} for n, m in artikelen]})
+        pagina["mainEntity"] = {"@id": url + "#blog"}
+    data = json.dumps({"@context": "https://schema.org", "@graph": graaf}, ensure_ascii=False).replace("</", "<\\/")
+    return f'<script type="application/ld+json">{data}</script>\n'
+
+
+def nette_links(tekst: str, namen) -> str:
+    """Interne links naar hetzelfde adres als canonical en sitemap: warmtepomp.html wordt /warmtepomp."""
+    def wissel(m):
+        if m[1] not in namen:
+            return m[0]
+        return f'href="/{"" if m[1] == "index.html" else m[1][:-5]}{m[2] or ""}"'
+    return re.sub(r'href="/?([a-z0-9-]+\.html)(#[^"]*)?"', wissel, tekst)
+
+
 def main():
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -314,6 +405,8 @@ def main():
             og_type = "article"
             extra_head += artikel_schema(meta, pad.name)
             inhoud = inhoud.replace("<!--ARTIKEL-META-->", artikel_kop(meta))
+        if pad.name in KRUIMEL:
+            extra_head += pagina_schema(pad.name, meta, inhoud, artikelen)
         html = TEMPLATE.format(
             titel=meta["titel"],
             omschrijving=meta["omschrijving"],
@@ -326,7 +419,7 @@ def main():
             scripts=scripts,
             css=css,
         )
-        (OUT / pad.name).write_text(html, encoding="utf-8")
+        (OUT / pad.name).write_text(nette_links(html, {n for n, _, _ in bronnen}), encoding="utf-8")
         if not meta.get("noindex"):
             pagina_namen.append((pad.name, meta.get("bijgewerkt") or meta.get("datum")))
 
