@@ -2,6 +2,7 @@
 titel: Rekentool: verdient een thuisbatterij zich voor jou terug?
 omschrijving: Bereken met je eigen cijfers hoeveel een thuisbatterij per jaar bespaart na het einde van de saldering en na hoeveel jaar je hem hebt terugverdiend.
 script: rekentools.js
+bijgewerkt: 2026-12-26
 -->
 <article class="artikel">
   <div class="wrap smal">
@@ -17,6 +18,14 @@ script: rekentools.js
 
     <form class="tool" id="tool-batterij" novalidate>
       <div class="velden">
+        <div class="veld">
+          <label for="b-soort">Wat voor batterij overweeg je?</label>
+          <div class="invoer"><select id="b-soort" name="soort" style="border:0;padding:11px 12px;font-size:1rem;width:100%;background:transparent;color:inherit">
+            <option value="stekker" selected>Stekkerbatterij (zelf plaatsen)</option>
+            <option value="vast">Vaste batterij (met installateur)</option>
+          </select></div>
+          <span class="hulp">We vullen een voorbeeld in voor capaciteit en prijs. Pas dat gerust aan.</span>
+        </div>
         <div class="veld">
           <label for="b-opwek">Opwek zonnepanelen per jaar</label>
           <div class="invoer"><input id="b-opwek" name="opwek" type="number" inputmode="decimal" min="0" step="100" value="4000"><span class="eenheid">kWh</span></div>
@@ -38,9 +47,9 @@ script: rekentools.js
           <span class="hulp">Stekkerbatterijen zijn vaak 2&ndash;5 kWh, vaste batterijen 5&ndash;15 kWh.</span>
         </div>
         <div class="veld">
-          <label for="b-prijs">Prijs inclusief installatie</label>
-          <div class="invoer"><input id="b-prijs" name="prijs" type="number" inputmode="decimal" min="0" step="100" value="4500"><span class="eenheid">&euro;</span></div>
-          <span class="hulp">Voorbeeldbedrag. Vul de prijs uit je offerte in.</span>
+          <label for="b-prijs">Prijs, inclusief eventuele installatie</label>
+          <div class="invoer"><input id="b-prijs" name="prijs" type="number" inputmode="decimal" min="0" step="50" value="1200"><span class="eenheid">&euro;</span></div>
+          <span class="hulp">Voorbeeldbedrag. Vul de prijs van de winkel of uit je offerte in.</span>
         </div>
         <div class="veld">
           <label for="b-stroomprijs">Stroomprijs per kWh (alles inbegrepen)</label>
@@ -79,7 +88,7 @@ script: rekentools.js
 
     <div class="cta">
       <h3>Loont het? Vraag een vaste prijs aan</h3>
-      <p>De rekentool rekent met een gemiddelde prijs. Wil je weten wat een vaste thuisbatterij bij jou echt kost? Hupsago vergelijkt grote merken en geeft een vaste totaalprijs inclusief installatie.</p>
+      <p>De rekentool begint met een voorbeeldprijs. Wil je weten wat een vaste thuisbatterij bij jou echt kost? Hupsago vergelijkt grote merken en geeft een vaste totaalprijs inclusief installatie.</p>
       <a class="knop knop-zon" href="https://hupsago.com/tip/6FMCGEFD" rel="sponsored nofollow noopener" target="_blank">Bekijk je prijs bij Hupsago</a>
       <p class="affiliate-label">Partnerlink: wij krijgen een vergoeding als je via deze link een batterij koopt.</p>
     </div>
@@ -100,6 +109,8 @@ script: rekentools.js
     <h2>Hoe rekent deze tool?</h2>
     <p>De tool berekent hoeveel van je overgebleven zonnestroom de batterij kan opslaan en 's avonds weer kan leveren. Elke kWh die je zo zelf gebruikt, hoef je niet in te kopen. Je levert hem dan ook niet terug, dus je mist de terugleververgoeding maar betaalt ook geen terugleverkosten.</p>
     <ul>
+      <li><strong>Voorbeeldprijzen:</strong> een stekkerbatterij van 5 kWh voor &euro;&nbsp;1.200, op basis van de <a href="thuisbatterij-vergelijken.html">richtprijzen in onze vergelijking</a>. Een vaste batterij van 10 kWh voor &euro;&nbsp;4.700 inclusief installatie en na teruggave van de btw, naar de prijs die <a href="https://www.zonneplan.nl/thuisbatterij/zonneplan-vs-homewizard/" rel="noopener">Zonneplan</a> noemt. Bij andere aanbieders kan dat flink verschillen.</li>
+      <li><strong>Vermogen:</strong> telt niet mee. Een stekkerbatterij levert vaak maximaal 800 watt. Kook je elektrisch of heb je een warmtepomp, dan bespaar je daardoor minder dan de tool laat zien.</li>
       <li><strong>Rendement:</strong> 90%. Van elke 10 kWh die erin gaat, komt er 9 weer uit.</li>
       <li><strong>Bruikbare capaciteit:</strong> 90% van de opgegeven capaciteit.</li>
       <li><strong>Laadcycli:</strong> 250 per jaar. In de winter is er vaak te weinig zon om de batterij vol te laden.</li>
