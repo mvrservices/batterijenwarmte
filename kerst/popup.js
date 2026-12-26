@@ -33,7 +33,7 @@
     '<h2 id="bwk-titel">Fijne kerstdagen en een zonnig 2027</h2>' +
     '<p>Bedankt voor je bezoek in 2026. Ik wens jou en iedereen die je lief is warme feestdagen en een gezond nieuw jaar.<br><b>Michel</b></p>' +
     '<button type="button" class="geluid">Speel af met geluid</button>' +
-    '<button type="button" class="dicht">Verder naar de website</button><p class="info">Alle uitleg en rekentools vind je gratis op de site. Ik verdien aan affiliatelinks, jij betaalt niets extra. <a href="/over.html#verdienmodel">Zo werkt dat</a>.</p></div></div>';
+    '<button type="button" class="dicht">Verder naar de website</button><p class="info">Alle uitleg en rekentools vind je gratis op de site. Ik verdien aan affiliatelinks, jij betaalt niets extra. <a href="/over#verdienmodel">Zo werkt dat</a>.</p></div></div>';
   document.body.appendChild(d);
 
   var v = d.querySelector('video'), g = d.querySelector('.geluid'), vast = '';
