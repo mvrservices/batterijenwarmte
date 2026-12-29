@@ -208,7 +208,7 @@ FOOTER = """<footer class="site-footer">
       <div>
         <p class="footer-kop">Over deze site</p>
         <ul>
-          <li><a href="salderingsregeling-gestopt.html">Salderingsregeling stopt: wat nu?</a></li>
+          <li><a href="salderingsregeling-gestopt.html">Salderingsregeling gestopt: wat nu?</a></li>
           <li><a href="blog.html">Blog</a></li>
           <li><a href="over.html">Over mij en hoe ik geld verdien</a></li>
           <li><a href="privacy.html">Privacy en cookies</a></li>
@@ -415,7 +415,7 @@ def main():
             extra_head=extra_head,
             header=HEADER.format(links=links),
             inhoud=inhoud.strip(),
-            footer=FOOTER.replace("{jaar}", str(date.today().year)),
+            footer=FOOTER.replace("{jaar}", str(max(2027, date.today().year))),
             scripts=scripts,
             css=css,
         )
